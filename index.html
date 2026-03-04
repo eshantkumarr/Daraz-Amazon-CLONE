@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Daraz.PK ---CLONE</title>
+        <link rel="stylesheet" href="css/topbar.css">
+        <link rel="stylesheet" href="css/main.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    </head>
+    <body style="padding-bottom: 1000px;">
+        <div class="amazon-header">
+            <div class="amazon-header-left-section">
+              <a href="daraz.html" class="header-link">
+                <img class="amazon-logo"
+                  src="images/logo.png">
+                <img class="amazon-mobile-logo"
+                  src="images/mobile-logo.png">
+              </a>
+            </div>
+            <div class="amazon-header-middle-section">
+              <input class="search-bar" type="text" placeholder="Search">
+      
+              <button class="search-button">
+                <img class="search-icon" src="images/icons/search-icon.png">
+              </button>
+            </div>
+      
+            <div class="amazon-header-right-section">
+              <a class="orders-link header-link" href="orders.html">
+                <span class="returns-text">Returns</span>
+                <span class="orders-text">& Orders</span>
+              </a>
+      
+              <a class="cart-link header-link" href="addtocart.html">
+                <img class="cart-icon" src="images/cart.png">
+                <div class="cart-quantity"></div>
+                
+              </a>
+            </div>
+          </div>
+        </div>
+        <div style=" padding-top: 130px;">
+        <div class="middlerow">
+            
+            <div class="display">
+            <button class="left"><img src="images/left.png"></button>
+            <div class="images">
+                <img src="images/bbb.png" class="first">
+                <img src="images/bsp.png" class="second">
+                <img src="images/ena.png"  class="third">
+            </div>
+            <!-- <div class="dots"></div> -->
+            <button class="right"><img src="images/right.png"></button>
+            </div>
+            <div class="right-image"><img src="images/ad.png"></div>
+   
+        </div>
+        <div class="content">
+            <div class="products">
+<!--              
+                <div class="product">
+                    <div class="product-image"><img src="img/basketball.jpg"></div>
+                    <div>
+                        <div class="product-discription">Intermediate Size Basketball</div>
+                        <div class="product-rating"><img  class="product-rating-image"   src="img/rating.png"> 87</div>
+                        <div class="product-price">$20.95</div>
+                        <div class="product-quantity-selector">
+                            <select id="product-quantity-selector">
+                                <option selected="" value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select> 
+                        </div>
+                    </div>
+                    <div class="status">Added</div>
+                    <div class="addtocart-button">Add to Cart</div>
+                </div>
+                
+                <div class="product">
+                    <div class="product-image"><img src="img/basketball.jpg"></div>
+                    <div>
+                        <div class="product-discription">Intermediate Size Basketball</div>
+                        <div class="product-rating"><img  class="product-rating-image"   src="img/rating.png"> 87</div>
+                        <div class="product-price">$20.95</div>
+                        <div class="product-quantity-selector">
+                            <select id="product-quantity-selector">
+                                <option selected="" value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select> 
+                        </div>
+                    </div>
+                    <div class="status">Added</div>
+                    <div class="addtocart-button">Add to Cart</div>
+                </div>
+                
+                <div class="product">
+                    <div class="product-image"><img src="img/basketball.jpg"></div>
+                    <div>
+                        <div class="product-discription">Intermediate Size Basketball</div>
+                        <div class="product-rating"><img  class="product-rating-image"   src="img/rating.png"> 87</div>
+                        <div class="product-price">$20.95</div>
+                        <div class="product-quantity-selector">
+                            <select id="product-quantity-selector">
+                                <option selected="" value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select> 
+                        </div>
+                    </div>
+                    <div class="status">Added</div>
+                    <div class="addtocart-button">Add to Cart</div>
+                </div>
+                
+                
+
+                    
+            </div> -->
+        </div>
+
+    </div>
+        
+        
+
+    </body>
+    <script src="data/cart.js"></script>
+    <script src="data/products.js"></script>
+  
+    <script>
+        // const dotsContainer = document.querySelector('.dots');
+
+        const image = [document.querySelector('.first'), document.querySelector('.second'), document.querySelector('.third')];
+        const rightbutton = document.querySelector('.right');
+        const leftbutton  = document.querySelector('.left');
+       rightbutton.addEventListener('click', () => {
+            document.querySelector('.images').scrollLeft += 993;
+        })
+        leftbutton.addEventListener('click', () => {
+            document.querySelector('.images').scrollLeft -= 993;
+        })
+
+        //         image.forEach((_, i) => {
+        // const dot = document.createElement('span');
+        // dot.classList.add('dot');
+        // if (i === 0) dot.classList.add('active');
+        // dotsContainer.appendChild(dot);
+        // });
+
+     
+    </script>
+</html>
